@@ -59,6 +59,18 @@ function ProductCard({ product, onAdd }: { product: Product; onAdd: (l: Omit<Lin
             <div className="zt-chips">{SIZES.map(s => <button type="button" key={s} className={'zt-chip' + (size === s ? ' is-on' : '')} onClick={() => setSize(s)}><bdi>{s}</bdi></button>)}</div>
         </div>
 
+        {product.sizeGuide && <details className="zt-chart">
+            <summary>دليل المقاسات بالوزن</summary>
+            <table>
+                <thead><tr><th>المقاس</th><th>الوزن</th></tr></thead>
+                <tbody>{product.sizeGuide.rows.map(r => <tr key={r.size} className={size === r.size ? 'is-on' : ''}>
+                    <td><bdi>{r.size}</bdi></td>
+                    <td>لحد <bdi>{r.weight}</bdi> كجم</td>
+                </tr>)}</tbody>
+            </table>
+            <p className="zt-chart-note">المقاسات بالوزن. لو وزنك بين مقاسين، خد الأكبر.</p>
+        </details>}
+
         <button type="button" className="zt-add" disabled={!ready} onClick={add}>
             {added ? 'اتضاف للطلب ✓' : ready ? 'ضيف للطلب' : needColor ? 'اختار اللون والمقاس' : 'اختار المقاس'}
         </button>
