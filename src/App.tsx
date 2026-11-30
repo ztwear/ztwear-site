@@ -56,7 +56,10 @@ function ProductCard({ product, onAdd }: { product: Product; onAdd: (l: Omit<Lin
 
         <div className="zt-field">
             <div className="zt-label">المقاس</div>
-            <div className="zt-chips">{SIZES.map(s => <button type="button" key={s} className={'zt-chip' + (size === s ? ' is-on' : '')} onClick={() => setSize(s)}><bdi>{s}</bdi></button>)}</div>
+            <div className="zt-chips">{SIZES.map(s => {
+                const w = product.sizeGuide?.rows.find(r => r.size === s)?.weight;
+                return <button type="button" key={s} className={'zt-chip' + (size === s ? ' is-on' : '')} onClick={() => setSize(s)}><bdi>{s}</bdi>{w != null && <small className="zt-chip-w">لحد {w} كجم</small>}</button>;
+            })}</div>
         </div>
 
         <button type="button" className="zt-add" disabled={!ready} onClick={add}>
