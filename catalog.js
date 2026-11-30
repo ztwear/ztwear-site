@@ -55,7 +55,7 @@ export const FREE_METRO_SHIPPING = {
 
 // المنتج اللي يظهر فوق خالص في قسم "جديدنا". اكتب الـ id بتاعه من قايمة المنتجات تحت.
 // لو مش عايز قسم جديدنا اكتب null
-export const NEWEST_PRODUCT_ID = 'double-zip';
+export const NEWEST_PRODUCT_ID = 'sweatpants';
 
 
 // ---------------------------------------------------------------------
@@ -162,6 +162,20 @@ export const PRODUCTS = [
             charcoal: 'zip-gunmetal.jpg',
         },
     },
+    {
+        id: 'sweatpants',
+        name: 'سويت بانتس',
+        en: 'SWEATPANTS',
+        price: 600,
+        oldPrice: 800,
+        fabric: 'ميلتون قطن إسفنجي ١٠٠٪ معالج ضد الوبر والانكماش',
+        fits: ['بوكس فيت'],
+        defaultColor: 'heather',
+        colors: {
+            heather: 'sweat-heather.jpg',
+            black: 'sweat-black.jpg',
+        },
+    },
 ];
 
 
@@ -172,8 +186,7 @@ export const PRODUCTS = [
 //  لما المنتج يجهز: امسحه من هنا وضيفه في PRODUCTS فوق.
 // ---------------------------------------------------------------------
 export const COMING_SOON = [
-    { name: 'سويت بانتس', note: 'هيتوفر قريبًا، انتظرونا 🔥' },
-];
+    ];
 
 
 // ---------------------------------------------------------------------
