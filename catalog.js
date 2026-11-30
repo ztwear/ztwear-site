@@ -169,7 +169,7 @@ export const PRODUCTS = [
         price: 600,
         oldPrice: 800,
         fabric: 'ميلتون قطن إسفنجي ١٠٠٪ معالج ضد الوبر والانكماش',
-        fits: ['بوكس فيت'],
+        fits: ['وايد ليج'],
         defaultColor: 'heather',
         colors: {
             heather: 'sweat-heather.jpg',
