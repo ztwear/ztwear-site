@@ -102,3 +102,7 @@ html, body, #root { margin: 0; min-height: 100%; background: #0b0b0c; }
 .zt-igcard b{font-size:1.35rem}
 .zt-ig-k{font-size:.9rem;opacity:.92}
 .zt-ig-h{font-weight:800;background:rgba(0,0,0,.28);padding:4px 14px;border-radius:999px;margin-top:6px}
+
+/* دليل المقاسات بالوزن كسطر واحد تحت المقاسات */
+.zt-weightline{margin:-6px 0 0;color:#8b8b91;font-size:12.5px;line-height:1.8}
+.zt-weightline b{color:#e8e8ea;font-weight:700}

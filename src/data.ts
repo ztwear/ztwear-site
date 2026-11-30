@@ -6,9 +6,10 @@ export const SIZES = cat.SIZES as string[];
 export const GOVERNORATES = cat.GOVERNORATES as string[];
 
 export type Color = { name: string; hex: string };
+export type SizeGuide = { rows: { size: string; weight: number }[] };
 export type Product = {
     id: string; name: string; en: string; was?: number; price: number | null;
-    fabric?: string; fits: string[]; colors: Color[];
+    fabric?: string; fits: string[]; colors: Color[]; sizeGuide?: SizeGuide;
 };
 
 // كل الصور الموجودة في فولدر photos (اسم الملف -> لينك الصورة)
@@ -39,6 +40,7 @@ export const PRODUCTS: Product[] = (cat.PRODUCTS as any[]).map(p => {
         was: p.oldPrice ?? undefined,
         fabric: p.fabric || undefined,
         fits: p.fits, colors,
+        sizeGuide: p.sizeGuide || undefined,
     };
 });
 
